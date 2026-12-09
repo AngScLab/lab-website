@@ -4,9 +4,9 @@
 
 title: Ang Lab @ Penn State University College of Medicine
 first_name: Khai
-middle_name: C 
+middle_name: C
 last_name: Ang
-contact_note: >  
+contact_note: >
   Penn State College of Medicine,
   500 University Drive,
   Room C7850, Mail Code H059,
@@ -259,7 +259,7 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt", "assets/js/search/*.js", "DaphniaSpRNASeq/*", "DaphniaSingleCell/*"] # the Daphnia explorers are served as they are
 
 # -----------------------------------------------------------------------------
 # Terser
